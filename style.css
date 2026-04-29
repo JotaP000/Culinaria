@@ -1,0 +1,144 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Times New Roman', Times, serif;
+    background-color: rgb(240, 240, 240);
+    background-image: url('culinaria-italiana-1.jpg');
+    background-size: cover;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+header {
+    background-color: darkred;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    text-shadow: 2px 2px 2px black;
+    font-family: fantasy;
+}
+
+a {
+    color: white;
+    text-decoration: none;
+}
+
+main {
+    background-color: rgba(255, 255, 255, 0.95);
+    margin: 20px;
+    padding: 20px;
+    border-left: 10px goldenrod solid;
+    border-right: 10px goldenrod solid;
+    flex: 1;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 15%;
+    box-shadow: 3px 2px 5px black;
+}
+
+.salgado, .doce, .sobre {
+    display: block;
+    text-align: center;
+    margin: 25px 0;
+}
+
+h2 {
+    margin-bottom: 10px;
+}
+
+h3 {
+    text-align: center;
+    margin-top: 20px;
+}
+
+.macarrao, .doce-leite {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.receita-macarrao,
+.receita-doce-leite {
+    margin-bottom: 30px;
+}
+
+ul {
+    margin-left: 20px;
+}
+
+iframe {
+    width: 50%;
+    height: 220px;
+    border: none;
+    margin-top: 20px;
+}
+
+.teste {
+    background-color: darkred;
+    color: white;
+    padding: 20px;
+    border: 5px solid goldenrod;
+    border-radius: 20px;
+    text-align: center;
+}
+
+footer {
+    background-color: darkred;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    font-size: 12px;
+    width: auto;
+    border-radius: 10px;
+}
+
+@media (min-width: 600px) {
+
+    .salgado, .doce, .sobre {
+        display: inline-block;
+        width: 30%;
+        margin: 20px 1%;
+        vertical-align: top;
+    }
+
+    iframe {
+        height: 300px;
+    }
+}
+
+@media (min-width: 1024px) {
+
+body {
+    margin: 0 10%;
+}
+
+main {
+    padding: 40px;
+    border-left: 40px goldenrod solid;
+    border-right: 40px goldenrod solid;
+}
+
+    
+.macarrao, .receita-macarrao,
+.doce-leite, .receita-doce-leite {
+    display: inline-block;
+    width: 45%;
+    vertical-align: top;
+    margin: 20px 2%;
+}
+
+iframe {
+    height: 350px;
+}
+
+footer {
+    font-size: 14px;
+}
+}

@@ -1,0 +1,33 @@
+        <section class="inline">
+            <h3>Inline (em linha)</h3>
+            <div class="emLinha pai">
+                <div>1</div>
+                <div>2</div>
+                <div>3</div>
+            </div>
+        </section>
+
+.emLinha > div {
+    display: inline;
+    width: 100px;
+    height: 200px;
+    padding: 20px;
+    position: relative;
+    left: 40%;
+    top: 40%;
+
+
+MODELO ANTIGO:
+
+        <section class="salgado">
+            <h2>Prato Salgado</h2>
+            <a href="salgado.html"><img src="Imagens/salgado.jpeg" alt="Salgado"></a>
+        </section>
+        <section class="doce">
+            <h2>Prato Doce</h2>
+            <a href="doce.html"><img src="Imagens/doce.jpeg" alt="Doce"></a>
+        </section>
+        <section class="sobre">
+            <h2>Sobre</h2>
+            <a href="sobre.html"><img src="Imagens/interrogacao.png" alt="Sobre"></a>
+        </section>
